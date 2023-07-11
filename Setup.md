@@ -6,7 +6,6 @@ Purpose: Help developers set up their workstation to run the Froggie API.
   * Workloads:
     * ASP.NET and web development
     * Data storage and processing
-* [Git](https://git-scm.com/downloads)
 
 ## Run locally
 * Download [source code](https://github.com/syeager/froggie-api)
