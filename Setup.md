@@ -11,6 +11,7 @@ Purpose: Help developers set up their workstation to run the Froggie API.
 * Download [source code](https://github.com/syeager/froggie-api)
 * Open Froggie/Froggie.sln in Visual Studio
 * Set build properties:
+  * <img width="403" alt="image" src="https://github.com/syeager/froggie-api/assets/3910044/c5e6a9d1-a4f3-4f9e-8a1c-0b79f86b1a63">
   * Configuration: `Debug`
   * Startup Project: `Froggie.Api`
   * Profile: `Froggie.Api`
