@@ -17,4 +17,4 @@ Purpose: Help developers set up their workstation to run the Froggie API.
   * Profile: `Froggie.Api`
 * Rebuild solution (CTRL + Shift + B)
 * Run the API (F5)
-* Got to the [Open API page](https://localhost:5001) in your browser
+* Got to the [Open API page](https://localhost:5001/swagger/index.html) in your browser
