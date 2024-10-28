@@ -13,3 +13,4 @@
 * Service
 * Query
 * Command
+* Validator
